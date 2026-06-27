@@ -15,7 +15,7 @@ const staticRoute = require("./Routes/staticRouter")
 const userRoute = require('./Routes/user')
 
 // MongoDB Connection!
-connectToMongoDB("mongodb://127.0.0.1:27017/short-url")
+connectToMongoDB(process.env.MONGO_DB ?? "mongodb://127.0.0.1:27017/short-url")
 .then(() => console.log("MongoDB Connected!"));
 
 // View Engine Setup Of EJS!
